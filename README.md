@@ -32,6 +32,8 @@ Contrairement à FireStorm, Frida ne peut pas être utilisé ici à cause des d�
 
 Ouvrez l'APK dans Jadx-GUI et explorez le code source décompilé.
 
+<img width="1280" height="715" alt="image" src="https://github.com/user-attachments/assets/9f4ea450-633d-44cb-880f-7265b1ce332c" />
+
 **Éléments clés à comprendre :**
 - Package principal : `com.pwnsec.snake`
 - Classe d'entrée : `MainActivity`
@@ -124,6 +126,8 @@ adb logcat | grep -i "PWNSEC"
 # Ou plus large pour voir tous les logs de l'application
 adb logcat | grep -i "snake"
 ```
+<img width="1280" height="204" alt="image" src="https://github.com/user-attachments/assets/4e2b5648-d996-4a92-9f40-bf228aad43e6" />
+
 
 ### Flag attendu
 ```text
